@@ -47,7 +47,7 @@
     "cross-fetch": "^3.0.4",
     "file-loader": "^5.0.2",
     "fs-extra": "^8.1.0",
-    "glob": "^7.1.4",
+    "glob": "^15.0.0",
     "html-entities": "^1.2.1",
     "immer": "^5.0.0",
     "jest-circus": "^24.9.0",

@@ -17,7 +17,7 @@
     "@neo-one/smart-contract-lib": "^3.11.2",
     "@neo-one/utils": "^3.2.1",
     "app-root-dir": "^1.0.2",
-    "glob": "^7.1.4",
+    "glob": "^15.0.0",
     "tslib": "^1.10.0",
     "typescript": "3.9.5"
   },
